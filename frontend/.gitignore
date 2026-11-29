@@ -1,0 +1,29 @@
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Java build files
+target/
+backend/target/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
